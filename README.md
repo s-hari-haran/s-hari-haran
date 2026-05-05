@@ -1,60 +1,108 @@
-<!-- HACKER-ANIME HEADER (Glitch + Matrix) -->
+Hari Haran S
+
+Engineer building decision systems, AI infrastructure, and real-world automation.
+
+---
+
+🚀 What I Actually Do
+
+- Build AI systems that work under real-world constraints
+- Design decision engines (not just models)
+- Focus on evaluation, robustness, and system behavior
+- Work on LLMs, RAG pipelines, and agent-based systems
+
+---
+
+🧠 Featured Projects
+
+⚙️ ATRA — Autonomous Trading System
+
+Decision engine for evaluating trading strategies under real conditions
+
+- Event-driven backtesting (no lookahead bias)
+- Walk-forward validation + regime detection
+- Models transaction costs, slippage, and execution limits
+- Tests strategies against randomized baselines
+
+👉 This is not a signal generator.
+👉 This is a system that decides if a strategy deserves capital.
+
+---
+
+🤖 Agentic DevOps System
+
+Multi-agent system for automated incident handling
+
+- Agents coordinate via RabbitMQ
+- Kubernetes + Docker based microservices
+- Uses vector DB (Qdrant) to retrieve historical context
+- Simulates real DevOps workflows and decision pipelines
+
+👉 Not chatbot garbage.
+👉 Actual event-driven system architecture.
+
+---
+
+📄 DeedLens — AI Document Intelligence
+
+RAG system for structured understanding of legal documents
+
+- Semantic search using FAISS + embeddings
+- Entity extraction for financial + ownership data
+- API-based querying system
+- Handles unstructured → structured transformation
+
+---
+
+📊 Cognitive Offload
+
+Real-time AI-powered data processing platform
+
+- WebSocket-based real-time sync
+- LLM classification on streaming data
+- Backend + frontend integration
+
+---
+
+⚡ Tech Stack
+
+Languages
+Python, JavaScript, TypeScript, Java
+
+AI / Data
+LLMs, RAG, Embeddings, Vector DBs (FAISS, Qdrant), NLP
+
+Backend & Systems
+Node.js, Flask, REST APIs, Microservices
+
+Infra
+Docker, Kubernetes, RabbitMQ, GCP
+
+---
+
+📈 GitHub Stats
+
 <p align="center">
-  <img src="https://i.pinimg.com/originals/5f/52/51/5f5251d8672af7e54d83614f28f737d5.gif" width="700"/>
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=s-hari-haran&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s-hari-haran&theme=tokyonight" />
+</p>---
 
-<h1 align="center">⚔️Hari • Chaos Engineer • ML Alchemist • Terminal Samurai⚔️</h1>
+🔥 Current Focus
 
-<p align="center">
-  <i>Matrix-coded curiosity • AI • Cyber energy • Building at warp-speed</i>
-</p>
-
----
-
-## 🧬 Who Am I?
-I’m Hari — a builder with anime-level determination  
-and hacker-level chaos.
-
-I like:
-- 💚 ML sorcery that strains GPUs  
-- 💾 Breaking systems to understand them  
-- ⚔️ Cyberpunk aesthetics + automation  
-- 🧠 Voice/NLP/CV experiments  
-- 🧩 Learning at “main-character arc” speeds  
-- 🎧 Coding at 2 AM because brain go *brrrrr*
+- Building autonomous decision systems
+- Improving evaluation pipelines for AI + trading systems
+- Designing agent-based architectures that actually work
 
 ---
 
-## ⚡ Skill Arsenal — Terminal Buff Edition
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,androidstudio,tensorflow,pytorch,linux,docker,firebase,git,fastapi" />
-</p>
+📫 Contact
+
+- LinkedIn: https://linkedin.com/in/real-hari-haran
+- Email: shariharan9510@gmail.com
 
 ---
 
-## 🚀 S-Rank Projects (Lore Unlocked)
+⚠️ Note
 
-### 🍏 **Eyes of the Fridge — CV Food Freshness AI**
-- Detects spoilage  
-- Your fridge whispers secrets  
-- Mine snitches instantly  
-
----
-
-## 🕹️ Contact Terminal
-**LinkedIn:** https://linkedin.com/in/real-hari-haran  
-**Email:** shariharan9510@gmail.com
-
----
-
-## 🌌 Lore & Personality Perks
-- Main-character energy  
-- Learns fast enough to confuse teachers  
-- Builds fast enough to confuse teammates  
-- Likes honest > nice  
-- Rejects boredom like a cursed technique  
-- README still sexier than half the platform  
-
-<p align="center">
-  <img src="https://media.tenor.com/keV_iEI-kwoAAAAC/matrix-code.gif" width="700"/>
-</p>
+I don’t build tutorial projects.
+Everything here is aimed at real-world deployment and behavior under constraints.
