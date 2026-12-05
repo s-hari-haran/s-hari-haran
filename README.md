@@ -1,29 +1,34 @@
-# Hi, I'm Hari Haran 👋
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=190&section=header&text=Hari%20Haran%20S&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20systems%20%C2%B7%20decision%20engines%20%C2%B7%20real-world%20automation&descSize=17&descAlignY=58" alt="Hari Haran S" />
+</p>
 
-**I build AI systems that make decisions under real-world constraints, and the tools that keep them honest.**
+<p align="center">
+  <a href="https://github.com/s-hari-haran">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+build+AI+that+makes+real+decisions.;LLMs+%C2%B7+RAG+%C2%B7+multi-agent+systems;Evaluated+under+real-world+constraints.;Shipping+tools+people+actually+use." alt="Typing intro" />
+  </a>
+</p>
 
-LLMs, RAG pipelines and agents are the parts. Evaluation, robustness and how the whole system behaves when things go wrong are the job.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-realhariharan.live-0f172a?style=flat-square)](https://realhariharan.live)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-real--hari--haran-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/real-hari-haran)
-[![Email](https://img.shields.io/badge/Email-shariharan9510%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shariharan9510@gmail.com)
+<p align="center">
+  <a href="https://realhariharan.live"><img src="https://img.shields.io/badge/Portfolio-realhariharan.live-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/real-hari-haran"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shariharan9510@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## 🧠 Featured projects
+## 🧠 What I do
 
-### ⚙️ ATRA: Autonomous Trading System *(private)*
-A decision engine that decides whether a trading strategy deserves capital. It is not a signal generator.
-- Event-driven backtesting with no lookahead bias
-- Walk-forward validation and market-regime detection
-- Models transaction costs, slippage and execution limits
-- Tests every strategy against randomized baselines
+- Build AI systems that hold up under real-world constraints, not just in a demo
+- Design decision engines, not just models
+- Care most about evaluation, robustness and how a system behaves when things go wrong
+- Work with LLMs, RAG pipelines and agent-based systems
 
-### 🤖 [Agentic DevOps](https://github.com/s-hari-haran/devopscopilot)
-Multi-agent system for automated incident handling, built as event-driven microservices.
-- Agents coordinate over RabbitMQ
-- Docker and Kubernetes services
-- Qdrant vector search pulls up how similar incidents were handled before
+---
+
+## 🚀 Featured projects
+
+### 🏛️ [India Tenders MCP](https://github.com/s-hari-haran/india-mcp)
+Ask Claude, ChatGPT or Cursor about **~50,000 open Indian government tenders** from CPPP, GeM and 27+ state portals, refreshed every morning. Free, no sign-up, no API key.
 
 ### 📄 [DeedLens](https://github.com/s-hari-haran/deedlens)
 Turns unstructured property documents (deeds, agreements, leases) into structured, searchable data.
@@ -31,32 +36,28 @@ Turns unstructured property documents (deeds, agreements, leases) into structure
 - Hybrid keyword + semantic search over embeddings
 - Async processing pipeline behind a query API
 
-### 🏛️ [India Tenders MCP](https://github.com/s-hari-haran/india-mcp)
-Ask Claude, ChatGPT or Cursor about ~50,000 open Indian government tenders from CPPP, GeM and 27+ state portals, refreshed daily. Free, no API key.
+### 🤖 [DevOps Copilot](https://github.com/s-hari-haran/devopscopilot)
+A 5-agent system that finds bugs, analyses them with Gemini, manages the incident and opens a pull request with the fix.
 
 ### 🗂️ [Desk Board](https://github.com/s-hari-haran/desk-board)
 Your to-do list as your desktop wallpaper. A lightweight Windows task board in one Python file, with no extra packages.
-
-### 📊 [Cognitive Offload](https://github.com/s-hari-haran/cognitiveoffload)
-Real-time dashboard that pulls in Gmail and Slack, classifies messages with an LLM, and shows what actually needs you.
 
 ---
 
 ## ⚡ Tech stack
 
-| | |
-|---|---|
-| **Languages** | Python · TypeScript · JavaScript · Java |
-| **AI / data** | LLMs · RAG · embeddings · FAISS · Qdrant · NLP |
-| **Backend** | Node.js · Flask · REST APIs · microservices |
-| **Infra** | Docker · Kubernetes · RabbitMQ · GCP |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,nodejs,react,nextjs,flask,postgres,docker,kubernetes,rabbitmq,gcp&perline=13" alt="Tech stack" />
+</p>
+
+<p align="center"><sub>AI / data: LLMs · RAG · embeddings · FAISS · Qdrant · NLP</sub></p>
 
 ---
 
 ## 🔥 Right now
 
 - Building autonomous decision systems
-- Better evaluation pipelines for AI and trading systems
+- Better evaluation pipelines for AI systems
 - Agent architectures that hold up outside a demo
 
 ---
@@ -64,4 +65,8 @@ Real-time dashboard that pulls in Gmail and Slack, classifies messages with an L
 <p align="center">
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=s-hari-haran&theme=tokyonight" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=s-hari-haran&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=110&section=footer" alt="" />
 </p>
