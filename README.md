@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://realhariharan.live"><img src="https://img.shields.io/badge/Portfolio-realhariharan.live-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/real-hari-haran"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shariharan9510@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:realhariharan@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -26,9 +26,6 @@
 ---
 
 ## 🚀 Featured projects
-
-### 🏛️ [India Tenders MCP](https://github.com/s-hari-haran/india-mcp)
-Ask Claude, ChatGPT or Cursor about **~50,000 open Indian government tenders** from CPPP, GeM and 27+ state portals, refreshed every morning. Free, no sign-up, no API key.
 
 ### 📄 [DeedLens](https://github.com/s-hari-haran/deedlens)
 Turns unstructured property documents (deeds, agreements, leases) into structured, searchable data.
