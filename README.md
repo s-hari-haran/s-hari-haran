@@ -1,108 +1,67 @@
-Hari Haran S
+# Hi, I'm Hari Haran 👋
 
-Engineer building decision systems, AI infrastructure, and real-world automation.
+**I build AI systems that make decisions under real-world constraints, and the tools that keep them honest.**
 
----
+LLMs, RAG pipelines and agents are the parts. Evaluation, robustness and how the whole system behaves when things go wrong are the job.
 
-🚀 What I Actually Do
-
-- Build AI systems that work under real-world constraints
-- Design decision engines (not just models)
-- Focus on evaluation, robustness, and system behavior
-- Work on LLMs, RAG pipelines, and agent-based systems
+[![Portfolio](https://img.shields.io/badge/Portfolio-realhariharan.live-0f172a?style=flat-square)](https://realhariharan.live)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-real--hari--haran-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/real-hari-haran)
+[![Email](https://img.shields.io/badge/Email-shariharan9510%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shariharan9510@gmail.com)
 
 ---
 
-🧠 Featured Projects
+## 🧠 Featured projects
 
-⚙️ ATRA — Autonomous Trading System
+### ⚙️ ATRA: Autonomous Trading System *(private)*
+A decision engine that decides whether a trading strategy deserves capital. It is not a signal generator.
+- Event-driven backtesting with no lookahead bias
+- Walk-forward validation and market-regime detection
+- Models transaction costs, slippage and execution limits
+- Tests every strategy against randomized baselines
 
-Decision engine for evaluating trading strategies under real conditions
+### 🤖 [Agentic DevOps](https://github.com/s-hari-haran/devopscopilot)
+Multi-agent system for automated incident handling, built as event-driven microservices.
+- Agents coordinate over RabbitMQ
+- Docker and Kubernetes services
+- Qdrant vector search pulls up how similar incidents were handled before
 
-- Event-driven backtesting (no lookahead bias)
-- Walk-forward validation + regime detection
-- Models transaction costs, slippage, and execution limits
-- Tests strategies against randomized baselines
+### 📄 [DeedLens](https://github.com/s-hari-haran/deedlens)
+Turns unstructured property documents (deeds, agreements, leases) into structured, searchable data.
+- OCR and entity extraction for owners, amounts, dates and survey numbers
+- Hybrid keyword + semantic search over embeddings
+- Async processing pipeline behind a query API
 
-👉 This is not a signal generator.
-👉 This is a system that decides if a strategy deserves capital.
+### 🏛️ [India Tenders MCP](https://github.com/s-hari-haran/india-mcp)
+Ask Claude, ChatGPT or Cursor about ~50,000 open Indian government tenders from CPPP, GeM and 27+ state portals, refreshed daily. Free, no API key.
 
----
+### 🗂️ [Desk Board](https://github.com/s-hari-haran/desk-board)
+Your to-do list as your desktop wallpaper. A lightweight Windows task board in one Python file, with no extra packages.
 
-🤖 Agentic DevOps System
-
-Multi-agent system for automated incident handling
-
-- Agents coordinate via RabbitMQ
-- Kubernetes + Docker based microservices
-- Uses vector DB (Qdrant) to retrieve historical context
-- Simulates real DevOps workflows and decision pipelines
-
-👉 Not chatbot garbage.
-👉 Actual event-driven system architecture.
-
----
-
-📄 DeedLens — AI Document Intelligence
-
-RAG system for structured understanding of legal documents
-
-- Semantic search using FAISS + embeddings
-- Entity extraction for financial + ownership data
-- API-based querying system
-- Handles unstructured → structured transformation
+### 📊 [Cognitive Offload](https://github.com/s-hari-haran/cognitiveoffload)
+Real-time dashboard that pulls in Gmail and Slack, classifies messages with an LLM, and shows what actually needs you.
 
 ---
 
-📊 Cognitive Offload
+## ⚡ Tech stack
 
-Real-time AI-powered data processing platform
-
-- WebSocket-based real-time sync
-- LLM classification on streaming data
-- Backend + frontend integration
-
----
-
-⚡ Tech Stack
-
-Languages
-Python, JavaScript, TypeScript, Java
-
-AI / Data
-LLMs, RAG, Embeddings, Vector DBs (FAISS, Qdrant), NLP
-
-Backend & Systems
-Node.js, Flask, REST APIs, Microservices
-
-Infra
-Docker, Kubernetes, RabbitMQ, GCP
+| | |
+|---|---|
+| **Languages** | Python · TypeScript · JavaScript · Java |
+| **AI / data** | LLMs · RAG · embeddings · FAISS · Qdrant · NLP |
+| **Backend** | Node.js · Flask · REST APIs · microservices |
+| **Infra** | Docker · Kubernetes · RabbitMQ · GCP |
 
 ---
 
-📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s-hari-haran&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s-hari-haran&theme=tokyonight" />
-</p>---
-
-🔥 Current Focus
+## 🔥 Right now
 
 - Building autonomous decision systems
-- Improving evaluation pipelines for AI + trading systems
-- Designing agent-based architectures that actually work
+- Better evaluation pipelines for AI and trading systems
+- Agent architectures that hold up outside a demo
 
 ---
 
-📫 Contact
-
-- LinkedIn: https://linkedin.com/in/real-hari-haran
-- Email: shariharan9510@gmail.com
-
----
-
-⚠️ Note
-
-I don’t build tutorial projects.
-Everything here is aimed at real-world deployment and behavior under constraints.
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=s-hari-haran&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=s-hari-haran&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
