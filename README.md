@@ -39,6 +39,9 @@ A 5-agent system that finds bugs, analyses them with Gemini, manages the inciden
 ### 🗂️ [Desk Board](https://github.com/s-hari-haran/desk-board)
 Your to-do list as your desktop wallpaper. A lightweight Windows task board in one Python file, with no extra packages.
 
+### 🎮 [Mech Up!](https://getalife.pages.dev/mech/) · just for fun
+A 3D mecha shooter that runs in the browser. Fight on foot, fill your charge, then call down a giant mecha. Three modes (Battle, Steal the Mech, Ride Along), online rooms with friends, bots, and phone controls. **[Play it here](https://getalife.pages.dev/mech/)**.
+
 ---
 
 ## ⚡ Tech stack
